@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LuceFox — Профили подключения</title>
-  <meta name="description" content="Профили подключения LuceFox: готовые настройки Hiddify" />
-  <meta property="og:title" content="LuceFox — Профили подключения" />
-  <meta property="og:description" content="Профили подключения LuceFox: готовые настройки Hiddify" />
+  <title>LuceFox — Ключи подключения</title>
+  <meta name="description" content="Ключи подключения LuceFox: готовые настройки Hiddify" />
+  <meta property="og:title" content="LuceFox — Ключи подключения" />
+  <meta property="og:description" content="Ключи подключения LuceFox: готовые настройки Hiddify" />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#050114" />
   <link rel="icon" href="assets/icon.png" />
@@ -418,8 +418,10 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 0;
+      gap: 0;
+      width: fit-content;
+      max-width: 100%;
+      margin: 0 auto;
     }
 
     /* Unified iOS 26 Liquid Glass Buttons */
@@ -498,17 +500,74 @@
       transform: translateY(-1px);
     }
 
-    .fl-hero-link {
-      font-size: 13.5px;
-      font-weight: 600;
-      color: rgba(255, 255, 255, 0.8);
-      text-decoration: underline;
-      text-underline-offset: 4px;
-      transition: color 150ms var(--ease);
+    .fl-hero-btn-primary {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      min-width: min(304px, 84vw);
+      min-height: 58px;
+      padding: 15px 32px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.14) 100%);
+      border-color: rgba(255, 255, 255, 0.44);
+      color: #FFFFFF;
+      box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.68),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.14),
+        0 14px 34px rgba(5, 1, 20, 0.46);
     }
 
-    .fl-hero-link:hover {
+    .fl-hero-btn-primary:hover {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.2) 100%);
+      border-color: rgba(255, 255, 255, 0.62);
+      box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.78),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.18),
+        0 16px 38px rgba(5, 1, 20, 0.52);
+      transform: translateY(-1px);
+    }
+
+    .fl-hero-btn-flow {
+      position: relative;
+      z-index: 1;
+      width: calc(100% - 28px);
+      min-height: 46px;
+      margin-top: -14px;
+      padding: 20px 22px 11px;
+      border-radius: 0 0 24px 24px;
+      border-top: 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.17) 52%, rgba(255, 255, 255, 0.09) 100%);
+      border-color: rgba(255, 255, 255, 0.28);
+      box-shadow:
+        inset 0 12px 16px -11px rgba(5, 1, 20, 0.56),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.26),
+        0 10px 26px rgba(5, 1, 20, 0.32);
+    }
+
+    .fl-hero-btn-flow svg {
+      width: 15px;
+      height: 15px;
+      opacity: 0.85;
+    }
+
+    .fl-hero-btn-flow:hover {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.26) 52%, rgba(255, 255, 255, 0.14) 100%);
+      border-color: rgba(255, 255, 255, 0.46);
       color: #FFFFFF;
+      box-shadow:
+        inset 0 12px 16px -11px rgba(5, 1, 20, 0.44),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.4),
+        0 14px 30px rgba(5, 1, 20, 0.4);
+      transform: translateY(2px);
+    }
+
+    .fl-hero-btn-flow:active {
+      transform: translateY(1px) scale(0.99);
     }
 
     /* Hero Main Fox Full-Bleed Backdrop behind the Hero Text */
@@ -1378,6 +1437,21 @@
         font-size: 14px;
       }
 
+      .fl-hero-btn-primary {
+        min-width: min(276px, 86vw);
+        min-height: 54px;
+        padding: 14px 26px;
+        font-size: 16px;
+      }
+
+      .fl-hero-btn-flow {
+        width: calc(100% - 22px);
+        min-height: 44px;
+        margin-top: -13px;
+        padding: 19px 18px 10px;
+        font-size: 13.5px;
+      }
+
       .fl-split-upper {
         padding-bottom: 44px;
       }
@@ -1450,13 +1524,16 @@
       }
 
       .deeplink-row {
+        display: flex;
+        flex-wrap: wrap;
         gap: 8px;
       }
 
       .btn-app {
-        padding: 9px 6px;
-        font-size: 12.5px;
-        gap: 4px;
+        flex: 1 1 auto;
+        padding: 9px 12px;
+        font-size: 13px;
+        gap: 5px;
       }
 
       .guide-summary {
@@ -1641,17 +1718,31 @@
       box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 1), 0 10px 24px rgba(17, 19, 34, 0.1);
     }
 
-    /* Keep hero Liquid Glass button bright white on dark-sky hero in light theme */
-    html[data-theme="light"] .fl-hero .fl-btn-gold {
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.1) 100%);
-      border-color: rgba(255, 255, 255, 0.34);
+    /* Keep hero Liquid Glass buttons bright white on dark-sky hero in light theme */
+    html[data-theme="light"] .fl-hero .fl-btn-gold,
+    html[data-theme="light"] .fl-hero .fl-hero-btn-primary {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.14) 100%);
+      border-color: rgba(255, 255, 255, 0.44);
       color: #FFFFFF;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.52), 0 10px 26px rgba(6, 2, 20, 0.32);
+      box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.68), 0 14px 34px rgba(5, 1, 20, 0.44);
     }
 
-    html[data-theme="light"] .fl-hero .fl-btn-gold:hover {
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.32) 0%, rgba(255, 255, 255, 0.16) 100%);
-      border-color: rgba(255, 255, 255, 0.52);
+    html[data-theme="light"] .fl-hero .fl-btn-gold:hover,
+    html[data-theme="light"] .fl-hero .fl-hero-btn-primary:hover {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.2) 100%);
+      border-color: rgba(255, 255, 255, 0.62);
+    }
+
+    html[data-theme="light"] .fl-hero .fl-hero-btn-flow {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.17) 52%, rgba(255, 255, 255, 0.09) 100%);
+      border-color: rgba(255, 255, 255, 0.28);
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    html[data-theme="light"] .fl-hero .fl-hero-btn-flow:hover {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.26) 52%, rgba(255, 255, 255, 0.14) 100%);
+      border-color: rgba(255, 255, 255, 0.46);
+      color: #FFFFFF;
     }
 
     html[data-theme="light"] .fl-btn-outline-dark,
@@ -2242,7 +2333,7 @@
 
       <nav class="fl-nav" aria-label="Навигация">
         <a href="#hiddify-settings">Настройки Hiddify</a>
-        <a href="#profiles">Профили</a>
+        <a href="#profiles">Ключи</a>
         <a href="#guide">Инструкция</a>
       </nav>
 
@@ -2270,7 +2361,7 @@
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
           </svg>
         </button>
-        <a href="#profiles" class="fl-nav-cta">К профилям</a>
+        <a href="#guide" class="fl-nav-cta">Рекомендации</a>
       </div>
     </div>
   </header>
@@ -2297,14 +2388,20 @@
             <p class="fl-superheading">Luce<span>Fox</span></p>
             <h1 class="fl-hero-title">Ключи и настройки для мобильного и домашнего интернета</h1>
             <div class="fl-hero-actions">
-              <a href="#profiles" class="fl-btn fl-btn-gold">
-                <span>Выбрать профиль</span>
+              <a href="#hiddify-settings" class="fl-btn fl-btn-gold fl-hero-btn-primary">
+                <span>Сначала настройки</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="12" y1="5" x2="12" y2="19"></line>
                   <polyline points="19 12 12 19 5 12"></polyline>
                 </svg>
               </a>
-              <a href="#hiddify-settings" class="fl-hero-link">Параметры и маршруты для Hiddify</a>
+              <a href="#profiles" class="fl-btn fl-hero-btn-flow">
+                <span>Потом добавляем ключи</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <polyline points="19 12 12 19 5 12"></polyline>
+                </svg>
+              </a>
             </div>
           </div>
         </div>
@@ -2314,7 +2411,7 @@
       <section class="fl-hiddify-section" id="hiddify-settings" aria-labelledby="hiddify-settings-heading">
         <div class="container">
           <div class="fl-section-heading">
-            <p class="fl-h2-sub">Импортируйте параметры клиента и правила маршрутизации перед добавлением профиля.</p>
+            <p class="fl-h2-sub">Импортируйте параметры клиента и правила маршрутизации перед добавлением ключа.</p>
           </div>
 
           <div class="fl-white-cards-grid">
@@ -2391,7 +2488,7 @@
       <section class="fl-profiles-section" id="profiles" aria-labelledby="profiles-heading">
         <div class="container">
           <div class="fl-section-heading">
-            <h2 class="fl-h2 fl-h2-dark" id="profiles-heading">Профили подключения</h2>
+            <h2 class="fl-h2 fl-h2-dark" id="profiles-heading">Ключи подключения</h2>
           </div>
 
           <div class="profiles-grid" id="profiles-grid"></div>
@@ -2421,9 +2518,9 @@
                   <div class="step-head">
                     <span class="step-num">02</span>
                     <span class="step-sep" aria-hidden="true">·</span>
-                    <span class="step-title">Добавьте профиль</span>
+                    <span class="step-title">Добавьте ключ</span>
                   </div>
-                  <p class="step-text">Скопируйте ссылку нужного профиля, отсканируйте QR-код или нажмите кнопку быстрого добавления.</p>
+                  <p class="step-text">Скопируйте ссылку нужного ключа, отсканируйте QR-код или нажмите кнопку быстрого добавления.</p>
                 </li>
                 <li class="guide-step">
                   <div class="step-head">
@@ -2452,7 +2549,7 @@
   <footer class="fl-footer">
     <div class="container fl-footer-inner">
       <span class="fl-footer-brand" id="footer-brand">LuceFox</span>
-      <span id="footer-meta">Автоматическая синхронизация профилей</span>
+      <span id="footer-meta">Автоматическая синхронизация ключей</span>
     </div>
   </footer>
 
@@ -2468,7 +2565,7 @@
   <!-- QR Zoom Modal -->
   <div class="qr-modal-backdrop" id="qr-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title" hidden>
     <div class="qr-modal">
-      <h3 class="qr-modal-title" id="qr-modal-title">QR-код профиля</h3>
+      <h3 class="qr-modal-title" id="qr-modal-title">QR-код ключа</h3>
       <div class="qr-modal-box" id="qr-modal-box"></div>
       <button type="button" class="fl-btn fl-btn-outline-dark qr-modal-close" id="qr-modal-close">Закрыть</button>
     </div>
@@ -2650,7 +2747,7 @@
         profiles: [
           {
             id: "wl",
-            title: "🦊LuceFox ⚪ Mobile",
+            title: "🦊LuceFox 📱Mobile 🟢",
             subtitle: "Мобильная сеть",
             accent: "cyan",
             update_interval_hours: 1,
@@ -2662,12 +2759,12 @@
             deeplinks: {
               hiddify: "hiddify://import/https://raw.githubusercontent.com/Licastra/todolist/main/feed_w.txt",
               happ: "happ://add/https://raw.githubusercontent.com/Licastra/todolist/main/feed_w.txt",
-              v2rayng: "v2rayng://install-sub?url=https%3A%2F%2Fraw.githubusercontent.com%2FLicastra%2Ftodolist%2Fmain%2Ffeed_w.txt&name=%F0%9F%A6%8ALuceFox%20%E2%9A%AA%20Mobile"
+              shadowrocket: "shadowrocket://add/sub://" + btoa("https://raw.githubusercontent.com/Licastra/todolist/main/feed_w.txt") + "?remarks=" + encodeURIComponent("🦊LuceFox 📱Mobile 🟢")
             }
           },
           {
             id: "bl",
-            title: "🦊LuceFox ⚫ Wi-Fi",
+            title: "🦊LuceFox 🛜Wi-Fi 🟢",
             subtitle: "Wi-Fi и проводной",
             accent: "amber",
             update_interval_hours: 2,
@@ -2679,7 +2776,7 @@
             deeplinks: {
               hiddify: "hiddify://import/https://raw.githubusercontent.com/Licastra/todolist/main/feed_b.txt",
               happ: "happ://add/https://raw.githubusercontent.com/Licastra/todolist/main/feed_b.txt",
-              v2rayng: "v2rayng://install-sub?url=https%3A%2F%2Fraw.githubusercontent.com%2FLicastra%2Ftodolist%2Fmain%2Ffeed_b.txt&name=%F0%9F%A6%8ALuceFox%20%E2%9A%AB%20Wi-Fi"
+              shadowrocket: "shadowrocket://add/sub://" + btoa("https://raw.githubusercontent.com/Licastra/todolist/main/feed_b.txt") + "?remarks=" + encodeURIComponent("🦊LuceFox 🛜Wi-Fi 🟢")
             }
           }
         ]
@@ -3156,7 +3253,16 @@
         if (e.key === 'Escape' && !qrBackdrop.hidden) closeQrModal();
       });
 
-      const APP_LABELS = { hiddify: 'Hiddify', happ: 'Happ', v2rayng: 'v2rayNG' };
+      const APP_LABELS = { hiddify: 'Hiddify', happ: 'Happ', shadowrocket: 'Shadowrocket' };
+
+      function buildShadowrocketLink(profile) {
+        if (profile && profile.deeplinks && profile.deeplinks.shadowrocket) {
+          return profile.deeplinks.shadowrocket;
+        }
+        const raw = profile && profile.raw_url ? String(profile.raw_url).split('#')[0] : '';
+        if (!raw) return '';
+        return 'shadowrocket://add/sub://' + btoa(raw) + '?remarks=' + encodeURIComponent((profile && profile.title) || '');
+      }
 
       function createSvgIcon(pathMarkup) {
         return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + pathMarkup + '</svg>';
@@ -3210,7 +3316,7 @@
 
           const titleEl = document.createElement('h3');
           titleEl.className = 'profile-title';
-          titleEl.textContent = profile.title || 'Профиль';
+          titleEl.textContent = profile.title || 'Ключ';
 
           const subEl = document.createElement('p');
           subEl.className = 'profile-subtitle';
@@ -3238,6 +3344,7 @@
           identity.appendChild(subEl);
           identity.appendChild(metaEl);
 
+          /* Вывод количества узлов закомментирован
           const metric = document.createElement('div');
           metric.className = 'profile-metric';
 
@@ -3251,9 +3358,10 @@
 
           metric.appendChild(countEl);
           metric.appendChild(countLabel);
+          */
 
           head.appendChild(identity);
-          head.appendChild(metric);
+          // head.appendChild(metric);
           card.appendChild(head);
 
           if (!isReady) {
@@ -3266,7 +3374,7 @@
 
             const pNote = document.createElement('p');
             pNote.className = 'pending-note';
-            pNote.textContent = 'Профиль готовится и станет доступен после ближайшей синхронизации.';
+            pNote.textContent = 'Ключ готовится и станет доступен после ближайшей синхронизации.';
 
             pending.appendChild(pTitle);
             pending.appendChild(pNote);
@@ -3283,7 +3391,7 @@
             input.readOnly = true;
             input.className = 'url-input';
             input.value = profile.raw_url || '';
-            input.setAttribute('aria-label', 'Ссылка профиля ' + (profile.title || ''));
+            input.setAttribute('aria-label', 'Ссылка ключа ' + (profile.title || ''));
             input.addEventListener('click', function () {
               input.select();
             });
@@ -3320,14 +3428,14 @@
             const qrBtn = document.createElement('button');
             qrBtn.type = 'button';
             qrBtn.className = 'qr-trigger';
-            qrBtn.setAttribute('aria-label', 'Увеличить QR-код для ' + (profile.title || 'профиля'));
+            qrBtn.setAttribute('aria-label', 'Увеличить QR-код для ' + (profile.title || 'ключа'));
 
             const qrHost = document.createElement('div');
             qrHost.className = 'qr-canvas-host';
             qrBtn.appendChild(qrHost);
 
             qrBtn.addEventListener('click', function () {
-              openQrModal(profile.title || 'QR-код профиля', profile.raw_url || '');
+              openQrModal(profile.title || 'QR-код ключа', profile.raw_url || '');
             });
 
             const qrHint = document.createElement('span');
@@ -3339,7 +3447,7 @@
             body.appendChild(controls);
             body.appendChild(qrCol);
 
-            if (profile.deeplinks && typeof profile.deeplinks === 'object') {
+            if ((profile.deeplinks && typeof profile.deeplinks === 'object') || profile.raw_url) {
               const dlGroup = document.createElement('div');
               dlGroup.className = 'deeplink-group';
 
@@ -3350,8 +3458,10 @@
               const dlRow = document.createElement('div');
               dlRow.className = 'deeplink-row';
 
-              ['hiddify', 'happ', 'v2rayng'].forEach(function (key) {
-                const href = profile.deeplinks[key];
+              const links = (profile.deeplinks && typeof profile.deeplinks === 'object') ? profile.deeplinks : {};
+
+              ['hiddify', 'happ', 'shadowrocket'].forEach(function (key) {
+                const href = key === 'shadowrocket' ? buildShadowrocketLink(profile) : links[key];
                 if (!href) return;
                 const a = document.createElement('a');
                 a.className = 'btn-app';
@@ -3563,9 +3673,20 @@
         });
       }
 
+      function setupGuideAnchors() {
+        const guideDetails = document.querySelector('#guide .guide-details');
+        if (!guideDetails) return;
+        document.querySelectorAll('a[href="#guide"]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            guideDetails.open = true;
+          });
+        });
+      }
+
       async function init() {
         setupAccessGate();
         setupThemeToggle();
+        setupGuideAnchors();
         setupMediaFallbacks();
         setupHiddifySection();
         const statusData = await loadStatus();
