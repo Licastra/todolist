@@ -1,6 +1,6 @@
-#profile-title: base64:8J+mikx1Y2VGb3gg8J+bnFdpLUZpIPCfn6I=
+#profile-title: base64:4pqg77iPINCY0YHQv9C+0LvRjNC30YPQudGC0LUg0L7RgdC90L7QstC90L7QuSDQv9GA0L7RhNC40LvRjA==
 #profile-update-interval: 2
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDAyLjEyIDE0OjIwINCc0KHQmiDCtyAxMTMg0YPQt9C70L7Qsg==
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDAyLjEyIDE3OjMxINCc0KHQmiDCtyAxMTMg0YPQt9C70L7Qsg==
 vless://235a314a-d480-520e-fcd2-9820cc7b57b9@demsnp.welnax.ir:2087?security=tls&type=xhttp&headerType=none&encryption=none&path=%2F945746c7d0&host=demsnp.welnax.ir&mode=auto&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&sni=demsnp.welnax.ir&fp=chrome&alpn=h2%2Chttp%2F1.1&fragment=10-30%2C5-15%2Ctlshello#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20B-01%20%C2%B7%20XHTTP
 vless://a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b@demsn.welnax.ir:2087?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&headerType=none&host=demsn.welnax.ir&mode=auto&path=%2F945746c7d0&security=tls&sni=demsn.welnax.ir&type=xhttp&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20B-02%20%C2%B7%20XHTTP
 vless://cf333cda-0935-5b11-3b59-2617f7f59afd@demsnp.welnax.ir:2087?security=tls&type=xhttp&headerType=none&encryption=none&path=%2F945746c7d0&host=demsnp.welnax.ir&mode=auto&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&sni=demsnp.welnax.ir&fp=chrome&alpn=h2%2Chttp%2F1.1&fragment=10-30%2C5-15%2Ctlshello#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20B-03%20%C2%B7%20XHTTP
