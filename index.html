@@ -2200,6 +2200,12 @@
         transition-duration: 0.01ms !important;
       }
     }
+      /* center-single-profile */
+    #profiles-grid {
+      display: grid !important;
+      grid-template-columns: minmax(0, 560px) !important;
+      justify-content: center !important;
+    }
   </style>
   <script>
     const ACCESS_CODE = "Фокс888";
@@ -2488,7 +2494,7 @@
       <section class="fl-profiles-section" id="profiles" aria-labelledby="profiles-heading">
         <div class="container">
           <div class="fl-section-heading">
-            <h2 class="fl-h2 fl-h2-dark" id="profiles-heading">Ключи подключения</h2>
+            <h2 class="fl-h2 fl-h2-dark" id="profiles-heading">Подключение</h2>
           </div>
 
           <div class="profiles-grid" id="profiles-grid"></div>
