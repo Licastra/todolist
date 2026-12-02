@@ -1,6 +1,6 @@
 {
   "brand": "LuceFox",
-  "updated_msk": "02.12 15:20",
+  "updated_msk": "02.12 16:21",
   "repo": "Licastra/todolist",
   "pages_url": "https://licastra.github.io/todolist/",
   "profiles": [
@@ -11,7 +11,7 @@
       "accent": "cyan",
       "update_interval_hours": 1,
       "count": 270,
-      "updated_msk": "02.12 15:20",
+      "updated_msk": "02.12 16:21",
       "ready": true,
       "raw_url": "https://raw.githubusercontent.com/Licastra/todolist/main/feed_w.txt#LuceFox-WL",
       "cdn_url": "https://cdn.jsdelivr.net/gh/Licastra/todolist@main/feed_w.txt#LuceFox-WL",
