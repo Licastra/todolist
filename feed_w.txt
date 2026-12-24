@@ -1,6 +1,6 @@
 #profile-title: base64:8J+mikx1Y2VGb3gg8J+fog==
 #profile-update-interval: 1
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDI0LjEyIDEwOjIwINCc0KHQmiDCtyA1NCDRg9C30LvQvtCy
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDI0LjEyIDExOjIwINCc0KHQmiDCtyA1NSDRg9C30LvQvtCy
 vless://7914b0c4-dbef-437c-8034-13f45ea204ea@212.233.78.68:7452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-01%20%C2%B7%20REALITY
 vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-14-1g.whitenw.net:10454?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=onf.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-02%20%C2%B7%20REALITY
 vless://7914b0c4-dbef-437c-8034-13f45ea204ea@212.233.78.68:7452?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-03%20%C2%B7%20REALITY
@@ -39,19 +39,20 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?encryption=none
 vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-11-1g.xrent.cloud:10451?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=firefox#%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-36%20%C2%B7%20REALITY
 vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-11-1g.xrent.cloud:10451?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=ios#%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-37%20%C2%B7%20REALITY
 vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-11-1g.xrent.cloud:10451?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=qq#%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-38%20%C2%B7%20REALITY
-hysteria2://abca9fbd-7a55-40b6-a9d9-c9b0d1eca27d@189.74.114.183:54183?sni=rivernova.top#%F0%9F%87%A7%F0%9F%87%AC%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-39%20%C2%B7%20HY2
-hysteria2://0eb8aa8e7d845ff385fb1f6307c8a95a@62.60.239.64:8443?sni=vienna.allgoodvpn.su#%F0%9F%87%A6%F0%9F%87%B9%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-40%20%C2%B7%20HY2
-hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-41%20%C2%B7%20HY2
-hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443?sni=fn.acekai.ru#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-42%20%C2%B7%20HY2
-hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#%F0%9F%87%B0%F0%9F%87%B7%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-43%20%C2%B7%20HY2
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-44%20%C2%B7%20HY2
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-45%20%C2%B7%20HY2
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-46%20%C2%B7%20HY2
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-47%20%C2%B7%20HY2
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-48%20%C2%B7%20HY2
-vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-49%20%C2%B7%20VLESS
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%8C%90%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-50%20%C2%B7%20VLESS
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%8C%90%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-51%20%C2%B7%20VLESS
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=ios#%F0%9F%8C%90%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-52%20%C2%B7%20VLESS
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=safari#%F0%9F%8C%90%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-53%20%C2%B7%20VLESS
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-54%20%C2%B7%20VLESS
+vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fmediansk&security=tls&sni=web.max.vapery.ru&type=ws#%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-39%20%C2%B7%20WS
+hysteria2://abca9fbd-7a55-40b6-a9d9-c9b0d1eca27d@189.74.114.183:54183?sni=rivernova.top#%F0%9F%87%A7%F0%9F%87%AC%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-40%20%C2%B7%20HY2
+hysteria2://0eb8aa8e7d845ff385fb1f6307c8a95a@62.60.239.64:8443?sni=vienna.allgoodvpn.su#%F0%9F%87%A6%F0%9F%87%B9%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-41%20%C2%B7%20HY2
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-42%20%C2%B7%20HY2
+hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443?sni=fn.acekai.ru#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-43%20%C2%B7%20HY2
+hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#%F0%9F%87%B0%F0%9F%87%B7%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-44%20%C2%B7%20HY2
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-45%20%C2%B7%20HY2
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-46%20%C2%B7%20HY2
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-47%20%C2%B7%20HY2
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-48%20%C2%B7%20HY2
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-49%20%C2%B7%20HY2
+vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-50%20%C2%B7%20VLESS
+vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%8C%90%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-51%20%C2%B7%20VLESS
+vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%8C%90%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-52%20%C2%B7%20VLESS
+vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=ios#%F0%9F%8C%90%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-53%20%C2%B7%20VLESS
+vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=safari#%F0%9F%8C%90%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-54%20%C2%B7%20VLESS
+vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20%F0%9F%A6%8ALuceFox%20%C2%B7%20W-55%20%C2%B7%20VLESS
